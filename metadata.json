@@ -1,0 +1,6 @@
+{
+  "name": "Farhat Salon & Spa",
+  "description": "Luxury Ladies Beauty Salon, Bridal Studio & Premium Spa",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
